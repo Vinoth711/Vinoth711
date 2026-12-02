@@ -40,11 +40,11 @@
 <table align="center" width="100%">
   <tr>
     <td width="65%" valign="middle">
-      <p>👩‍💻 I'm <b>[Vinoth S]</b>, a <b>[Quality Control Executive]</b> based in <b>[YOUR_LOCATION]</b>.</p>
+      <p>👩‍💻 I'm <b>[Vinoth S]</b>, a <b>[Quality Control Executive]</b> based in <b>[Avadi]</b>.</p>
       <p>🔭 Currently working on <b>[Engine Factory Avadi]</b></p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="[YOUR_IMAGE_OR_GIF_URL]" alt="About [YOUR_NAME]" width="100%" />
+      <img src="[YOUR_IMAGE_OR_GIF_URL]" alt="About [Vinoth S]" width="100%" />
     </td>
   </tr>
 </table>
